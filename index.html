@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Richardson Xavier — Data Analyst</title>
-<!-- [MELHORIA] Meta description para SEO/recrutadores -->
 <meta name="description" content="Portfólio de Richardson Xavier — Analista de Dados com foco em Python, SQL e Business Intelligence.">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +33,6 @@ body {
   font-size: 15px;
   line-height: 1.6;
   overflow-x: hidden;
-  /* [MELHORIA] cursor none só em desktop — veja media query */
   cursor: none;
 }
 
@@ -154,7 +152,6 @@ nav {
   animation: fadeUp 0.8s 0.65s ease both;
 }
 
-/* [MELHORIA] Botões — cursor auto via pointer em mobile; none herdado em desktop */
 .btn-primary {
   background: var(--orange); color: #fff; border: none;
   padding: 12px 28px; border-radius: 9px; font-size: 14.5px; font-weight: 500;
@@ -176,7 +173,6 @@ nav {
 }
 .btn-ghost:hover { color: var(--text); border-color: var(--border2); transform: translateY(-2px); }
 
-/* [MELHORIA] Botões de projeto menores, dentro dos cards */
 .btn-sm {
   font-size: 12.5px; font-weight: 500; font-family: 'DM Sans', sans-serif;
   padding: 7px 16px; border-radius: 7px; text-decoration: none;
@@ -198,7 +194,6 @@ nav {
   color: var(--text); border-color: rgba(249,115,22,0.4); transform: translateY(-1px);
 }
 
-/* [MELHORIA] Área dos botões nos cards de projeto */
 .project-actions {
   display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px;
 }
@@ -425,13 +420,13 @@ footer {
 .reveal-d4 { transition-delay: 0.4s; }
 .reveal-d5 { transition-delay: 0.5s; }
 
-/* [MELHORIA] RESPONSIVE — desativa cursor custom em touch/mobile */
+
 @media (max-width: 768px) {
   /* Desativa cursor customizado em mobile */
   body { cursor: auto; }
   #cursor, #cursor-ring { display: none; }
 
-  /* [MELHORIA] Buttons em mobile voltam cursor normal */
+  /* Buttons em mobile voltam cursor normal */
   .btn-primary, .btn-ghost, .btn-sm { cursor: pointer; }
 
   nav { padding: 0 20px; }
@@ -446,7 +441,7 @@ footer {
   .contact-box { padding: 36px 24px; }
   footer { flex-direction: column; gap: 8px; text-align: center; }
 
-  /* [MELHORIA] Hero actions empilha melhor em mobile */
+  /* Hero actions empilha melhor em mobile */
   .hero-actions { flex-direction: column; align-items: center; }
   .hero-actions .btn-primary,
   .hero-actions .btn-ghost { width: 100%; max-width: 280px; justify-content: center; }
@@ -455,12 +450,12 @@ footer {
   .skills-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 42px; }
 
-  /* [MELHORIA] Botões de projeto ficam full-width em telas muito pequenas */
+  /* Botões de projeto ficam full-width em telas muito pequenas */
   .project-actions { flex-direction: column; }
   .project-actions .btn-sm { justify-content: center; }
 }
 
-/* [MELHORIA] Garante pointer-events em dispositivos touch (coarse pointer) */
+/* Garante pointer-events em dispositivos touch (coarse pointer) */
 @media (pointer: coarse) {
   body { cursor: auto; }
   #cursor, #cursor-ring { display: none; }
@@ -487,13 +482,13 @@ footer {
 </nav>
 
 <!-- HERO -->
-<!-- [MELHORIA] Adicionados botões GitHub e Baixar Currículo no hero -->
+
 <div class="hero" role="banner">
   <div class="hero-badge">Disponível para oportunidades</div>
   <h1>Richardson<br><em>Xavier</em></h1>
   <p class="hero-sub">
     Graduando em Tecnologias da Informação e Comunicação pela UFSC,
-    com foco em <strong>análise de dados</strong> e soluções orientadas a dados.
+    com foco em <strong>análise de dados</strong>, soluções orientadas a dados e <strong>segurança da informação</strong>.
     Python &middot; SQL &middot; Business Intelligence.
   </p>
   <div class="hero-actions">
@@ -503,7 +498,7 @@ footer {
       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
       Ver GitHub
     </a>
-    <!-- [MELHORIA] Botão Baixar Currículo — substitua o href pelo link real do seu CV -->
+    <!-- Botão Baixar Currículo — substitua o href pelo link real do seu CV -->
     <a href="#" class="btn-ghost" download aria-label="Baixar Currículo em PDF">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
       Baixar Currículo
@@ -520,7 +515,6 @@ footer {
 <!-- SOBRE -->
 <section id="sobre" aria-labelledby="sobre-titulo">
   <div class="section-label reveal">Sobre mim</div>
-  <!-- [MELHORIA] Texto mais direto e focado em impacto -->
   <h2 class="section-title reveal reveal-d1" id="sobre-titulo">Dados como linguagem,<br>insights como resultado.</h2>
   <div class="about-grid">
     <div class="about-text reveal reveal-d2">
@@ -629,7 +623,6 @@ footer {
 <div class="divider"></div>
 
 <!-- PROJETOS -->
-<!-- [MELHORIA] Adicionados botões "Ver código" e "Ver projeto" em cada card, além de descrições reescritas -->
 <section id="projetos" aria-labelledby="projetos-titulo">
   <div class="section-label reveal">Trabalhos</div>
   <h2 class="section-title reveal reveal-d1" id="projetos-titulo">Projetos Relevantes</h2>
@@ -639,7 +632,7 @@ footer {
     <article class="project-item reveal reveal-d1">
       <div>
         <div class="project-name">Sistema de Gestão para Agência de Marketing</div>
-        <!-- [MELHORIA] Descrição reescrita com foco em impacto -->
+       
         <div class="project-desc">Banco de dados relacional projetado do zero para centralizar o controle de projetos, prazos e performance de equipes — viabilizando relatórios e dashboards de BI em cima dos dados estruturados.</div>
         <ul class="project-points">
           <li>Modelagem e implementação de BD relacional com SQL normalizado</li>
@@ -650,7 +643,7 @@ footer {
           <span class="tag">SQL</span><span class="tag">Modelagem Relacional</span>
           <span class="tag">BI</span><span class="tag">Python</span>
         </div>
-        <!-- [MELHORIA] Botões de ação — substitua os hrefs pelos links reais -->
+    
         <div class="project-actions">
           <a href="https://github.com/richdeport" target="_blank" rel="noopener noreferrer" class="btn-sm btn-sm-primary" aria-label="Ver código no GitHub">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -667,7 +660,7 @@ footer {
     <article class="project-item reveal reveal-d2">
       <div>
         <div class="project-name">Classificador de Imagens com CNN</div>
-        <!-- [MELHORIA] Descrição reescrita com foco em impacto -->
+       
         <div class="project-desc">Modelo de visão computacional treinado com transfer learning para classificar imagens com alta acurácia, cobrindo todo o pipeline: coleta, pré-processamento, treinamento e inferência.</div>
         <ul class="project-points">
           <li>Transfer learning sobre arquitetura CNN pré-treinada</li>
@@ -678,7 +671,7 @@ footer {
           <span class="tag">Python</span><span class="tag">CNN</span>
           <span class="tag">Transfer Learning</span><span class="tag">NumPy</span>
         </div>
-        <!-- [MELHORIA] Botões de ação -->
+  
         <div class="project-actions">
           <a href="https://github.com/richdeport" target="_blank" rel="noopener noreferrer" class="btn-sm btn-sm-primary" aria-label="Ver código no GitHub">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -695,7 +688,7 @@ footer {
     <article class="project-item reveal reveal-d3">
       <div>
         <div class="project-name">Sistema de Decisão com Lógica Fuzzy</div>
-        <!-- [MELHORIA] Descrição reescrita com foco em impacto -->
+       
         <div class="project-desc">Sistema de apoio à decisão capaz de lidar com variáveis subjetivas e incertezas — útil em contextos onde os dados não são binários e o julgamento humano precisa ser modelado computacionalmente.</div>
         <ul class="project-points">
           <li>Funções de pertinência, base de regras e defuzzificação completas</li>
@@ -707,7 +700,7 @@ footer {
           <span class="tag">Fuzzy Logic</span>
           <span class="tag">Modelagem Computacional</span>
         </div>
-        <!-- [MELHORIA] Botões de ação -->
+      
         <div class="project-actions">
           <a href="https://github.com/richdeport" target="_blank" rel="noopener noreferrer" class="btn-sm btn-sm-primary" aria-label="Ver código no GitHub">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -795,7 +788,7 @@ footer {
 
 <script>
 (function() {
-  // [MELHORIA] Cursor customizado só em dispositivos não-touch
+  //  Cursor customizado só em dispositivos não-touch
   var isTouch = window.matchMedia('(pointer: coarse)').matches;
   var cur  = document.getElementById('cursor');
   var ring = document.getElementById('cursor-ring');
